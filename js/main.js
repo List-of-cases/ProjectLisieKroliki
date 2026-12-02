@@ -94,7 +94,10 @@ if (bottomBunny) {
     bottomBunny.innerHTML = '<img src="./assets/gif/заєць1.gif" alt="Піксельний зайчик" style="width: 140px; height: auto; image-rendering: pixelated; display: block;">';
 }
 
-
+const bottomBunny2 = document.getElementById('bottomBunny2');
+if (bottomBunny2) {
+    bottomBunny2.innerHTML = '<img src="./assets/gif/заєць2.gif" alt="Піксельний зайчик2" style="width: 140px; height: auto; image-rendering: pixelated; display: block;">';
+}
 
 
 let lastSpawnTime = 0; 
