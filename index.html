@@ -140,7 +140,21 @@
                             користю і шкодою. Переходьте на наступну сторінку проєкту, щоб дізнатися про інші 4 фактори:
                             вплив на самооцінку, ідеальні образи в мережі та як знайти баланс між онлайн- і
                             офлайн-життям.</p>
-                        <p><a href="page1.html" class="next-page-link">Перейти до продовження →</a> <div style="width: 50px; height: 50px; object-fit: contain;" class="" id="colgatecat"></div></p>
+                        <p>
+                            <a href="page1.html" class="next-page-link">Перейти до продовження →</a>
+                        </p>
+                        <div class="colgate">
+                            <div style="width: 50px; height: 50px; object-fit: contain;" class="" id="colgatecat">
+                            </div>
+                            <div style="width: 50px; height: 50px; object-fit: contain;" class="" id="colgatecat1">
+                            </div>
+                            <div style="width: 50px; height: 50px; object-fit: contain;" class="" id="colgatecat2">
+                            </div>
+                            <div style="width: 50px; height: 50px; object-fit: contain;" class="" id="colgatecat3">
+                            </div>
+                            <div style="width: 50px; height: 50px; object-fit: contain;" class="" id="colgatecat4">
+                            </div>
+                        </div>
                     </div>
 
                 </main>
@@ -150,11 +164,79 @@
                 <p>Проєкт було створено в межах навчального закладу.</p>
                 <p><small>© 2026 Всі права захищені.</small></p>
             </footer>
+            <div class="spotlight-photo" id="spotPhoto">
+                <!-- Нижній шар: «прихований» кадр або яскрава версія -->
+                <img src="./assets/image/colgdftr.jpg" alt="Прихований шар фото" class="layer-reveal">
+                <!-- Верхній темний шар з «діркою» під курсором -->
+                <div class="layer-dark"></div>
+            </div>
 
         </div>
     </div>
 
     <script src="./js/main.js"></script>
+    <style>
+        .spotlight-photo {
+            position: relative;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            border-radius: 16px;
+            background: #000000;
+            --x: -999px;
+            --y: -999px;
+            --size: 140px;
+        }
+
+        .spotlight-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            user-select: none;
+        }
+
+        .layer-dark {
+            position: absolute;
+            inset: 0;
+            background: #000000;
+            /* Абсолютно черный цвет без прозрачности */
+            -webkit-mask-image: radial-gradient(circle var(--size) at var(--x) var(--y),
+                    transparent 0%,
+                    transparent 45%,
+                    black 100%);
+            mask-image: radial-gradient(circle var(--size) at var(--x) var(--y),
+                    transparent 0%,
+                    transparent 45%,
+                    black 100%);
+            pointer-events: none;
+        }
+    </style>
+
+    <script>
+        const box = document.getElementById('spotPhoto');
+
+        function moveLight(clientX, clientY) {
+            const rect = box.getBoundingClientRect();
+            const x = clientX - rect.left;
+            const y = clientY - rect.top;
+            box.style.setProperty('--x', `${x}px`);
+            box.style.setProperty('--y', `${y}px`);
+        }
+
+        box.addEventListener('pointerenter', (e) => {
+            moveLight(e.clientX, e.clientY);
+        });
+
+        box.addEventListener('pointermove', (e) => {
+            moveLight(e.clientX, e.clientY);
+        });
+
+        box.addEventListener('pointerleave', () => {
+            // Уводим луч далеко за пределы блока — экран становится полностью черным
+            box.style.setProperty('--x', '-999px');
+            box.style.setProperty('--y', '-999px');
+        });
+    </script>
 </body>
 
 </html>
