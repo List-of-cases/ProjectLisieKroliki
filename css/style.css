@@ -354,12 +354,12 @@ a {
 
 
 body.dark-theme .page-layout-wrapper::before {
-    background-color: #171720;
+    background-color: #3f3f94;
 }
 
 body.dark-theme {
     background-color: #171720;
-    background-image: linear-gradient(135deg, #182322 0%, #191E2B 100%);
+    background-image: linear-gradient(135deg, #102836 0%, #211030 100%);
     background-attachment: fixed;
     color: #EAE7F0;
 }
