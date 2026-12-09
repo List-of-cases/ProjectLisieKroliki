@@ -96,7 +96,7 @@ if (bottomBunny) {
 
 const bottomBunny2 = document.getElementById('bottomBunny2');
 if (bottomBunny2) {
-    bottomBunny2.innerHTML = '<img src="./assets/gif/заєць2.gif" alt="Піксельний зайчик2" style="width: 140px; height: auto; image-rendering: pixelated; display: block;">';
+    bottomBunny2.innerHTML = '<img src="./assets/gif/заєць1.gif" alt="Піксельний зайчик2" style="width: 140px; height: auto; image-rendering: pixelated; display: block;">';
 }
 
 
@@ -113,7 +113,7 @@ document.addEventListener('mousemove', function (e) {
     const particle = document.createElement('span');
     
     // Вибираємо випадковий символ (зірочки трапляються частіше, кролик — рідше)
-    const icons = ['✦', '✨', '⋆', '🐰'];
+    const icons = ['✦', '⋆'];
     particle.textContent = icons[Math.floor(Math.random() * icons.length)];
 
     // Налаштовуємо вигляд і позицію прямо під курсором
