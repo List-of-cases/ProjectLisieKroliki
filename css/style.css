@@ -534,3 +534,192 @@ body.dark-theme .image-placeholder {
 .step-text {
     flex: 1;
 }
+
+
+/* ==================================
+   BUNNYNET — FINAL HOVER DESIGN
+================================== */
+
+/* 1. Анимация ссылок в хедере */
+
+.nav-links-wrapper a {
+    position: relative;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-links-wrapper a::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #A397C4;
+    border-radius: 5px;
+    transition: width 0.3s ease;
+}
+
+.nav-links-wrapper a:hover {
+    color: #A397C4;
+}
+
+.nav-links-wrapper a:hover::after {
+    width: 100%;
+}
+
+/* 2. Анимация содержания страницы */
+
+.sidebar-nav a {
+    display: block;
+    border-radius: 9px;
+    transition: 
+        background-color 0.3s ease,
+        color 0.3s ease,
+        padding-left 0.3s ease;
+}
+
+.sidebar-nav a:hover {
+    background-color: #F0ECF7;
+    color: #756B98;
+    padding-left: 19px;
+}
+
+/* 3. Подложка перехода на следующую страницу */
+
+.text-inner-wrapper {
+    background: linear-gradient(
+        110deg,
+        #F3EFF9 0%,
+        #EDF3FA 100%
+    );
+    border: none;
+    border-radius: 22px;
+    padding: 35px;
+    margin-top: 30px;
+}
+
+.text-inner-wrapper h2 {
+    color: #373047;
+}
+
+.text-inner-wrapper p {
+    color: #625F6D;
+}
+
+/* Нижняя часть подложки */
+
+.next-section-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Кнопка перехода */
+
+.next-page-link {
+    display: inline-block;
+    background: #625D7D;
+    color: #FFFFFF;
+    padding: 15px 25px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: none;
+}
+
+.next-page-link:hover {
+    background: #756B98;
+    color: #FFFFFF;
+}
+
+/* Убираем лишние эффекты */
+
+.image-placeholder,
+.image-placeholder:hover,
+.section-card,
+.step-card {
+    transform: none;
+    transition: none;
+    box-shadow: none;
+}
+
+/* Тёмная тема */
+
+body.dark-theme .text-inner-wrapper {
+    background: linear-gradient(
+        110deg,
+        #302D40,
+        #293444
+    );
+}
+
+body.dark-theme .text-inner-wrapper h2 {
+    color: #EAE7F0;
+}
+
+body.dark-theme .text-inner-wrapper p {
+    color: #C6C1D1;
+}
+
+body.dark-theme .sidebar-nav a:hover {
+    background-color: #383349;
+    color: #C4B6E0;
+}
+
+
+
+
+
+
+#intro,
+#scroll-effect,
+#pros-cons {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 10px;
+    border-radius: 0;
+}
+
+
+
+
+body.dark-theme #intro,
+body.dark-theme #scroll-effect,
+body.dark-theme #pros-cons {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+
+.divider {
+    height: 2px;
+    border: none;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        #C5B4DD 25%,
+        #A397C4 50%,
+        #C5D8ED 75%,
+        transparent 100%
+    );
+    margin: 35px 0;
+    border-radius: 10px;
+}
+
+
+
+body.dark-theme .divider {
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        #514767 25%,
+        #A397C4 50%,
+        #596D88 75%,
+        transparent 100%
+    );
+}
