@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./assets/image/лого.png">
+
+    <title>Bunnynet</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header class="top-nav-wrapper">
+        <a href="./index.html" class="nav-brand-wrapper">
+            <div class="nav-logo" id="logo"></div>
+            <span class="nav-brand-name">Bunnynet</span>
+        </a>
+
+        <div class="nav-links-wrapper">
+            <a href="./index.html">Головна</a>
+            <a href="./page1.html">Емоції та FOMO</a>
+            <a href="./page2.html">Цифровий баланс</a>
+            <a href="./sources.html">Джерела</a>
+        </div>
+
+        <button class="burger-btn" id="burgerBtn" aria-label="Відкрити меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <template id="mobileMenuTemplate">
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="close-btn" id="closeBtn" aria-label="Закрити меню">✕</button>
+            <nav class="mobile-nav">
+                <a href="./index.html">Головна</a>
+                <a href="./page1.html">Емоції та FOMO</a>
+                <a href="./page2.html">Цифровий баланс</a>
+                <a href="./sources.html">Джерела</a>
+            </nav>
+        </div>
+    </template>
+
+    <div class="page-layout-wrapper">
+        <aside class="sidebar-wrapper">
+            <div class="sidebar-title">Зміст сторінки</div>
+            <nav class="sidebar-nav">
+                <a href="#phantom">Фантомні вібрації</a>
+                <a href="#balance">Цифровий баланс</a>
+                <a href="#hygiene">Цифрова гігієна</a>
+                <a href="#time-control">Контроль часу</a>
+                <a href="#evenings">Вечори без екранів</a>
+                <button class="theme-toggle-btn" id="themeToggle">Місяць / Сонце</button>
+        </aside>
+        <div class="content-wrapper">
+            <div class="main-card-wrapper">
+                <main class="main-card">
+                    <div id="phantom" class="split-block">
+                        <div class="split-text">
+                            <h2>5. Фантомні вібрації: коли телефон «оживає» в кишені</h2>
+                            <p>Сидиш на уроці, слухаєш музику чи просто гуляєш, і раптом чітко відчуваєш — телефон у
+                                кишені чи в руці вібрує. Достаєш його, перевіряєш екран, а там абсолютно порожньо,
+                                жодного нового сповіщення.</p>
+                            <p>Знайоме відчуття? Це так звані «фантомні вібрації» — психологічний феномен, який
+                                доводить, наскільки сильно наша нервова система перенапружена. Мозок настільки звик
+                                постійно чекати на сигнал із зовнішнього світу, що починає сам собі «домальовувати»
+                                вібрацію, перебуваючи в стані постійного стресу та очікування.</p>
+                        </div>
+
+                        <div class="split-image">
+
+                            <div class="image-placeholder" id="phantomPic">Картинка: Фантомні вібрації</div>
+                        </div>
+                    </div>
+
+                    <div class="divider"></div>
+
+                   <div id="balance" class="balance-intro">
+                        <h2>6. Цифровий баланс: як взяти гаджети під контроль?</h2>
+                        <p>Зовсім викинути телефон чи видалити всі додатки у XXI столітті нереально та й не потрібно.
+                            Головне — навчитися управляти соцмережами, а не дозволяти їм керувати вами. Допомагають
+                            прості, але дієві кроки:</p>
+                    </div>
+
+                    <div id="hygiene" class="step-card card-type-1">
+                        <div class="step-image">
+
+                            <div class="image-placeholder" id="hygienePic">Картинка: Цифрова гігієна</div>
+                        </div>
+                        <div class="step-text">
+                            <h3>Цифрова гігієна</h3>
+                            <p>Сміливо відписуйся від усіх пабліків і людей, які псують тобі настрій, викликають
+                                заздрість чи токсичні емоції. Створи свій безпечний і надихаючий простір.</p>
+                        </div>
+                    </div>
+
+                    <div id="time-control" class="step-card card-type-2">
+                        <div class="step-text">
+                            <h3>Контроль часу</h3>
+                            <p>Налаштуй ліміти на використання найзалипальніших додатків у налаштуваннях смартфона, щоб
+                                алгоритми не забирали твій вільний час непомітно.</p>
+                        </div>
+                        <div class="step-image">
+
+                            <div class="image-placeholder" id="timePic">Картинка: Контроль часу</div>
+                        </div>
+                    </div>
+
+                    <div id="evenings" class="step-card card-type-1">
+                        <div class="step-image">
+                            <div class="image-placeholder" id="eveningPic">Картинка: Вечір без екранів</div>
+                        </div>
+                        <div class="step-text">
+                            <h3>Вечори без екранів</h3>
+                            <p>Спробуй відкладати телефон хоча б за 30–40 хвилин до сну, замінюючи його паперовою
+                                книжкою, малюванням чи музикою. Пам'ятай: гаджети та додатки — це лише інструменти для
+                                нашого розвитку та розваги, а твоє справжнє життя відбувається тут і зараз, по цей бік
+                                екрана.</p>
+                        </div>
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <div class="text-inner-wrapper" style="display: flex; justify-content: space-between; align-items: center;">
+                        <p><a href="sources.html" class="next-page-link">Переглянути джерела проєкту →</a></p>
+                        <div id="bottomBunny"></div>
+</div>
+
+                </main>
+            </div>
+
+            <footer class="main-footer-wrapper">
+                <p>Проєкт було створено в межах навчального закладу.</p>
+                <p><small>© 2026 Всі права захищені.</small></p>
+            </footer>
+        </div>
+    </div>
+
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
