@@ -673,3 +673,19 @@ body.dark-theme .image-placeholder {
 .burger-btn:active {
     transform: scale(0.96);
 }
+
+/* Легкая анимация при наведении на карточки источников (.section-card) */
+.section-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease !important;
+}
+
+.section-card:hover {
+    transform: translateX(6px);
+    box-shadow: 0 8px 20px rgba(36, 36, 50, 0.12) !important;
+    filter: brightness(1.03);
+}
+
+/* Тень для карточек в темной теме при наведении */
+body.dark-theme .section-card:hover {
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3) !important;
+}
