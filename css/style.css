@@ -543,15 +543,6 @@ body.dark-theme .image-placeholder {
     flex: 1;
 }
 
-<<<<<<< HEAD
-=======
-
-/* ==================================
-   BUNNYNET — FINAL HOVER DESIGN
-================================== */
-
-/* 1. Анимация ссылок в хедере */
-
 .nav-links-wrapper a {
     position: relative;
     text-decoration: none;
@@ -578,8 +569,6 @@ body.dark-theme .image-placeholder {
     width: 100%;
 }
 
-/* 2. Анимация содержания страницы */
-
 .sidebar-nav a {
     display: block;
     border-radius: 9px;
@@ -594,8 +583,6 @@ body.dark-theme .image-placeholder {
     color: #756B98;
     padding-left: 19px;
 }
-
-/* 3. Подложка перехода на следующую страницу */
 
 .text-inner-wrapper {
     background: linear-gradient(
@@ -617,16 +604,12 @@ body.dark-theme .image-placeholder {
     color: #625F6D;
 }
 
-/* Нижняя часть подложки */
-
 .next-section-bottom {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 20px;
 }
-
-/* Кнопка перехода */
 
 .next-page-link {
     display: inline-block;
@@ -644,7 +627,6 @@ body.dark-theme .image-placeholder {
     color: #FFFFFF;
 }
 
-/* Убираем лишние эффекты */
 
 .image-placeholder,
 .image-placeholder:hover,
@@ -655,7 +637,6 @@ body.dark-theme .image-placeholder {
     box-shadow: none;
 }
 
-/* Тёмная тема */
 
 body.dark-theme .text-inner-wrapper {
     background: linear-gradient(
@@ -677,9 +658,6 @@ body.dark-theme .sidebar-nav a:hover {
     background-color: #383349;
     color: #C4B6E0;
 }
-
-
-
 
 
 
@@ -733,4 +711,3 @@ body.dark-theme .divider {
         transparent 100%
     );
 }
->>>>>>> 245fb5c2f713144c147160b67467094d7a9f86aa
