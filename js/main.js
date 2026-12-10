@@ -86,11 +86,7 @@ setCardImage('phantomPic', './assets/image/6.jpg', 'Фантомні вібра�
 setCardImage('hygienePic', './assets/image/7.jpg', 'Цифрова гігієна');
 setCardImage('timePic', './assets/image/8.png', 'Контроль часу');
 setCardImage('eveningPic', './assets/image/9.jpg', 'Вечори без екранів');
-setCardImage('colgatecat', './assets/image/colgate.png', 'Вечори без екранів');
-setCardImage('colgatecat1', './assets/image/colgagte.jpg', 'Вечори без екранів');
-setCardImage('colgatecat2', './assets/image/colgdftr.jpg', 'Вечори без екранів');
-setCardImage('colgatecat3', './assets/image/cpllgate.jpg', 'Вечори без екранів');
-setCardImage('colgatecat4', './assets/image/collgateee.jpg', 'Вечори без екранів');
+setCardImage('colgatecat', './assets/image/colgate.png', 'колгейт кот с зубками');
 
 
 const bottomBunny = document.getElementById('bottomBunny');
